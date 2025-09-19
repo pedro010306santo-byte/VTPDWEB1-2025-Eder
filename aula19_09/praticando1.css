@@ -1,0 +1,229 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html,body {
+  height: 100%;
+}
+
+body {
+  background-color: #cbeef2; 
+  font-family: Georgia, "Times New Roman", serif;
+  color: #072a2a;
+  line-height: 1.4;
+}
+
+/* header grande */
+.site-header {
+  background-color: #bfeff5; 
+  padding: 22px 18px;
+  border-bottom: 2px solid rgba(0,0,0,0.08);
+}
+.site-header h1 {
+  font-size: 44px;
+  font-weight: 700;
+  color: #0b2626;
+  letter-spacing: 0.5px;
+}
+
+.container {
+  width: calc(100% - 40px);
+  max-width: 1150px;
+  margin: 18px auto;
+}
+
+.sec {
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  border-radius: 2px;
+  position: relative;
+  overflow: hidden;
+  min-height: 66px;
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.02) inset;
+}
+
+.sec-1 {
+  background-color: #f09a9a; /* vermelho rosado */
+  border: 3px solid rgba(120,0,0,0.15);
+  height: 88px;
+}
+.sec-1 h2 {
+  color: #9d0f0f;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.sec-2 {
+  background-image: url('gato.png');
+  background-repeat: repeat-x;
+  background-size: auto 60px; 
+  background-position: center left;
+  height: 64px;
+  color: #00061a; /* texto azul escuro */
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html,body {
+  height: 100%;
+}
+
+body {
+  background-color: #cbeef2; 
+  font-family: Georgia, "Times New Roman", serif;
+  color: #072a2a;
+  line-height: 1.4;
+}
+
+/* header grande */
+.site-header {
+  background-color: #bfeff5; 
+  padding: 22px 18px;
+  border-bottom: 2px solid rgba(0,0,0,0.08);
+}
+.site-header h1 {
+  font-size: 44px;
+  font-weight: 700;
+  color: #0b2626;
+  letter-spacing: 0.5px;
+}
+
+.container {
+  width: calc(100% - 40px);
+  max-width: 1150px;
+  margin: 18px auto;
+}
+
+.sec {
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  border-radius: 2px;
+  position: relative;
+  overflow: hidden;
+  min-height: 66px;
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.02) inset;
+}
+
+.sec-1 {
+  background-color: #f09a9a; /* vermelho rosado */
+  border: 3px solid rgba(120,0,0,0.15);
+  height: 98px;
+}
+.sec-1 h2 {
+  color: #9d0f0f;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+
+.sec-2 {
+  /* imagem repetida horizontalmente — use gato.png como tile */
+  background-image: url('gato.png');
+  background-repeat: repeat-x;
+  background-size: auto 60px; /* manter altura do tile parecida */
+  background-position: center left;
+  height: 64px;
+ 
+  color: #072a9f; 
+  background-image: url('gato.png');
+  background-repeat: repeat-x;
+  background-size: auto 60px; /* manter altura do tile parecida */
+  background-position: center left;
+  height: 64px;
+}
+.sec-2::before {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; top: 0; bottom: 0;
+  background: rgba(190, 230, 255, 0.06); /* leve overlay */
+  pointer-events: none;
+}
+.sec-2 h2 {
+  color: #1437a8;
+  font-size: 20px;
+  margin-bottom: 6px;
+  text-shadow: 0 1px 0 rgba(255,255,255,0.4);
+}
+
+/* Seção 3: verde translúcido */
+.sec-3 {
+  background-color: rgba(0,150,80,0.12); /* verde claro translúcido */
+  border: 1px solid rgba(0,100,40,0.08);
+  height: 96px;
+}
+.sec-3 h2 {
+  color: #0d5a3b;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+/* textos das seções */
+.sec p {
+  font-size: 14px;
+  margin-top: 4px;
+  max-width: 900px;
+}
+
+/* imagem grande do gato no canto inferior direito sobrepondo conteúdo */
+.gato-grande {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 260px;
+  height: auto;
+  z-index: 5;
+  pointer-events: none;
+  /* leve sombra para combinar com a imagem da referência */
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,0.15));
+}
+
+/* barra de rolagem fina similar à imagem (apenas visual) */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.2); border-radius: 6px; }
+
+/* ajustes responsivos básicos */
+@media (max-width: 640px) {
+  .site-header h1 { font-size: 28px; }
+  .gato-grande { width: 160px; right: 10px; bottom: 10px; }
+}
+
+
+/* Seção 3: verde translúcido */
+.sec-3 {
+  background-color: rgba(0,150,80,0.12); /* verde claro translúcido */
+  border: 1px solid rgba(0,100,40,0.08);
+  height: 96px;
+}
+.sec-3 h2 {
+  color: #0d5a3b;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+/* textos das seções */
+.sec p {
+  font-size: 14px;
+  margin-top: 4px;
+  max-width: 900px;
+}
+
+/* imagem grande do gato no canto inferior direito sobrepondo conteúdo */
+.gato-grande {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 260px;
+  height: auto;
+  z-index: 5;
+  pointer-events: none;
+  /* leve sombra para combinar com a imagem da referência */
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,0.15));
+}
+
+/* barra de rolagem fina similar à imagem (apenas visual) */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.2); border-radius: 6px; }
+
+/* ajustes responsivos básicos */
+@media (max-width: 640px) {
+  .site-header h1 { font-size: 28px; }
+  .gato-grande { width: 160px; right: 10px; bottom: 10px; }
+}
