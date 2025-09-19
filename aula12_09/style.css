@@ -1,0 +1,59 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #ccc;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+nav {
+  background-color: #666;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav li {
+  margin: 5px 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+}
+
+.red { background-color: red; color: white; padding: 2px 4px; }
+.green { background-color: green; color: white; padding: 2px 4px; }
+.blue { background-color: blue; color: white; padding: 2px 4px; }
+.yellow { background-color: yellow; color: black; padding: 2px 4px; }
+.black { background-color: black; color: white; padding: 2px 4px; }
+
+.bloco {
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.transparente { background-color: transparent; }
+.vermelho { background-color: lightcoral; }
+.verde { background-color: lightgreen; }
+.azul { background-color: lightblue; }
+.amarelo { background-color: lightyellow; }
+.preto { background-color: #333; color: white; }
+
+mark {
+  background-color: yellow;
+  color: black;
+  padding: 2px 4px;
+}
+
+strong {
+  background-color: red;
+  color: white;
+  padding: 2px 4px;
+}
